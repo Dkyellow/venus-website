@@ -2606,6 +2606,30 @@ table {
   flex-grow: 1;
 }
 
+.holiday-habits-heading {
+  margin: 0 0 10px;
+  color: #1a1a1a;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.holiday-habits-list {
+  list-style: disc;
+  margin: 0;
+  padding-left: 20px;
+  color: #6b7280;
+  font-size: 14.5px;
+  line-height: 1.65;
+}
+
+.holiday-habits-list li {
+  margin-bottom: 6px;
+}
+
+.holiday-habits-list li:last-child {
+  margin-bottom: 0;
+}
+
 .news-more {
   color: #6aaa47;
   font-size: 14px;
